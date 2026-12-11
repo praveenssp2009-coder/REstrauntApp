@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon Restaurant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #edefed;
+            font-family: Georgia, serif;
+            padding: 30px 5.7%;
+            color: #222;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 45px 0;
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .lemon {
+            width: 85px;
+            height: 145px;
+            background-color: #405d53;
+            border-radius: 50% 50% 45% 45%;
+            transform: rotate(12deg);
+            position: relative;
+        }
+
+        .lemon::before {
+            content: "";
+            position: absolute;
+            width: 35px;
+            height: 20px;
+            background: #405d53;
+            top: -8px;
+            right: 5px;
+            border-radius: 100% 0;
+            transform: rotate(-20deg);
+        }
+
+        .logo h1 {
+            color: #405d53;
+            font-size: 42px;
+            letter-spacing: 9px;
+            font-weight: bold;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #303030;
+            border-radius: 22px;
+            padding: 17px 25px;
+            margin: 0 0 43px;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-family: Arial, sans-serif;
+            font-size: 25px;
+            font-weight: bold;
+            padding: 8px 15px;
+        }
+
+        nav ul li a:hover {
+            color: #d8e7b5;
+        }
+
+        /* Promotional Banner */
+        .banner {
+            height: 245px;
+            border-radius: 22px;
+            background:
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("https://images.unsplash.com/photo-1473093295043-cdd812d0e601")
+                center/cover no-repeat;
+            color: white;
+            padding: 43px 22px;
+            margin-bottom: 22px;
+        }
+
+        .banner h2 {
+            font-size: 43px;
+            margin-bottom: 45px;
+        }
+
+        .banner p {
+            font-size: 16px;
+            line-height: 1.7;
+            max-width: 900px;
+        }
+
+        /* Information Cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background-color: #f5e7d5;
+            padding: 25px 22px;
+            border-radius: 22px;
+            min-height: 320px;
+        }
+
+        .card h2 {
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 17px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .card a {
+            color: #405d53;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 30px;
+            color: #405d53;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 20px 4%;
+            }
+
+            .logo {
+                gap: 15px;
+            }
+
+            .lemon {
+                width: 50px;
+                height: 90px;
+            }
+
+            .logo h1 {
+                font-size: 23px;
+                letter-spacing: 4px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav ul li a {
+                font-size: 19px;
+            }
+
+            .banner {
+                height: auto;
+                min-height: 250px;
+            }
+
+            .banner h2 {
+                font-size: 30px;
+                margin-bottom: 25px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <div class="lemon"></div>
+            <h1>LITTLE LEMON</h1>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Administration</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Promotional Banner -->
+    <section class="banner">
+        <h2>30% Off This Weekend</h2>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Suspendisse et congue massa, eu fringilla mauris.
+            Fusce dapibus vehicula ex at ultrices. Duis at varius ligula.
+            Integer pulvinar tempus quam, et consequat nulla viverra in.
+            Nullam ut tortor magna. Nulla eget placerat leo.
+            Nunc eu finibus magna, sed vulputate magna.
+        </p>
+    </section>
+
+    <!-- Three Information Cards -->
+    <section class="cards">
+
+        <div class="card">
+            <h2>Our New Menu</h2>
+
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601"
+                 alt="Delicious pasta">
+
+            <p>
+                Discover our delicious new dishes prepared
+                with fresh ingredients and authentic flavours.
+            </p>
+
+            <a href="#">See our new menu</a>
+        </div>
+
+        <div class="card">
+            <h2>Book a table</h2>
+
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+                 alt="Restaurant dining table">
+
+            <p>
+                Reserve your table and enjoy a wonderful
+                dining experience with your family and friends.
+            </p>
+
+            <a href="#">Book your table</a>
+        </div>
+
+        <div class="card">
+            <h2>Opening Hours</h2>
+
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+                 alt="Restaurant interior">
+
+            <p>
+                Monday - Friday: 9 AM - 10 PM<br>
+                Saturday: 10 AM - 11 PM<br>
+                Sunday: 10 AM - 9 PM
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <hr>
+        <p>Little Lemon Restaurant | Designed by Your Name</p>
+    </footer>
+
+</body>
+</html>
